@@ -15,7 +15,7 @@ description: "Knowledge base from \"基础会计（原初级会计学）（第11
 - **按主题提问** — 问"借贷规则"、"存货计价"、"账项调整"、"银行存款余额调节表"等，我会找到并读取相关章节
 - **按章节** — 直接问 `ch05` 或"第五章"，我加载该章（对应教材章节连续编号）
 - **速查** — 分录与账务决策看 [cheatsheet.md](cheatsheet.md)；方法库看 [patterns.md](patterns.md)；术语看 [glossary.md](glossary.md)
-- **实战案例** — 第5章以"大美同心口罩有限公司"45笔业务贯穿全书资金循环
+- **实战案例** — 第5章以"大美同心口罩有限责任公司"45笔经济业务贯穿全书资金循环
 
 当你问到核心框架未覆盖的主题时，我会先读对应章节文件再回答。
 
@@ -65,7 +65,7 @@ description: "Knowledge base from \"基础会计（原初级会计学）（第11
 | [ch02](chapters/ch02-elements-and-equation.md) | 会计要素与会计等式 | 六要素、会计恒等式、收入五步法、五种计量属性 |
 | [ch03](chapters/ch03-accounts-and-double-entry.md) | 账户与复式记账 | 借贷方向表、会计科目表、分录五步法、试算平衡 |
 | [ch04](chapters/ch04-vouchers.md) | 会计凭证 | 原始/记账凭证分类、现金↔银行只编付款凭证、红字更正 |
-| [ch05](chapters/ch05-business-cycle-entries.md) | 企业主要经济业务的核算 | 大美同心45笔分录、增值税价税分离、利润分配链 |
+| [ch05](chapters/ch05-business-cycle-entries.md) | 企业主要经济业务的核算 | 大美同心45笔业务、增值税价税分离、利润分配链 |
 | [ch06](chapters/ch06-account-classification.md) | 账户的分类 | 四种分类口径、九类用途结构、备抵账户、平行登记 |
 | [ch07](chapters/ch07-ledgers.md) | 会计账簿 | 账簿三维度分类、对账三相符、查错四法、更正三法 |
 | [ch08](chapters/ch08-cost-calculation.md) | 成本计算 | 资本性/收益性支出、盘存制度、发出存货四法 |
