@@ -33,7 +33,7 @@
 **Gram-Schmidt 格拉姆-施密特过程** — 减投影造正交基的递归算法（ch16）
 **hyperplane 超平面** — {x: n·x=b}；法向量 n（ch21）
 **identity matrix 单位矩阵** — Iₙ；乘法单位元（ch02, ch05）
-**IMT 可逆矩阵定理** — 方阵 15 条等价命题网络（ch05）
+**IMT 可逆矩阵定理** — 方阵 12 条等价命题网络（ch05；det A≠0、0 非特征值为后续追加条）
 **inconsistent 不相容** — 方程组无解（ch01）
 **inner product space 内积空间** — 定义了满足四公理内积的向量空间（ch17）
 **inverse 逆** — A⁻¹ 满足 AA⁻¹=A⁻¹A=I（ch05）
